@@ -1,0 +1,9 @@
+remote_channel,sca_status,unit_measure,observation
+Online,Non-SCA,EUR,4724071.380000001
+Online,Non-SCA,PN,97174.0
+Online,SCA,EUR,5546555.16
+Online,SCA,PN,18244.0
+POS,Non-SCA,EUR,320136.39
+POS,Non-SCA,PN,14843.0
+POS,SCA,EUR,2140666.84
+POS,SCA,PN,3894.0

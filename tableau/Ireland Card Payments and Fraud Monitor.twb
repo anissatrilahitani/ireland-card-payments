@@ -1,0 +1,2669 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1214.1327                               -->
+<workbook original-version='18.1' source-build='2026.3.3 (20263.26.1214.1327)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Household card spend' inline='true' name='federated.spendtrend01' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Household card spend' name='textscan.spend'>
+            <connection class='textscan' directory='Data' filename='spend_trend.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.spend' name='spend_trend.csv' table='[spend_trend#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='month_label' ordinal='0' />
+            <column datatype='string' name='series' ordinal='1' />
+            <column datatype='real' name='spend_eur' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[spend_trend.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[month_label]</local-name>
+            <parent-name>[spend_trend.csv]</parent-name>
+            <remote-alias>month_label</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[spend_trend.csv_C274D5ECDF80116A99044932DC61147E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>series</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[series]</local-name>
+            <parent-name>[spend_trend.csv]</parent-name>
+            <remote-alias>series</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[spend_trend.csv_C274D5ECDF80116A99044932DC61147E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[spend_trend.csv]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[spend_trend.csv_C274D5ECDF80116A99044932DC61147E]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='spend_trend.csv' datatype='table' name='[__tableau_internal_object_id__].[spend_trend.csv_C274D5ECDF80116A99044932DC61147E]' role='measure' type='quantitative' />
+      <column caption='Month Label' datatype='string' name='[month_label]' role='dimension' type='nominal' />
+      <column caption='Series' datatype='string' name='[series]' role='dimension' type='nominal' />
+      <column caption='Spend Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/spend_trend.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>month_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[month_label]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>month_label</remote-alias>
+            <ordinal>0</ordinal>
+            <family>spend_trend.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>34</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[spend_trend.csv_C274D5ECDF80116A99044932DC61147E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>series</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[series]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>series</remote-alias>
+            <ordinal>1</ordinal>
+            <family>spend_trend.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[spend_trend.csv_C274D5ECDF80116A99044932DC61147E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <family>spend_trend.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>34</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[spend_trend.csv_C274D5ECDF80116A99044932DC61147E]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='spend_trend.csv' id='spend_trend.csv_C274D5ECDF80116A99044932DC61147E'>
+            <properties context=''>
+              <relation connection='textscan.spend' name='spend_trend.csv' table='[spend_trend#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='month_label' ordinal='0' />
+            <column datatype='string' name='series' ordinal='1' />
+            <column datatype='real' name='spend_eur' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Domestic and overseas channels' inline='true' name='federated.channeltr01' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Domestic and overseas channels' name='textscan.channel'>
+            <connection class='textscan' directory='Data' filename='channel_trend.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.channel' name='channel_trend.csv' table='[channel_trend#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='month_label' ordinal='0' />
+            <column datatype='string' name='series' ordinal='1' />
+            <column datatype='real' name='spend_eur' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[channel_trend.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>month_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[month_label]</local-name>
+            <parent-name>[channel_trend.csv]</parent-name>
+            <remote-alias>month_label</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[channel_trend.csv_063BF93D5D98EDDF64EA317655B53ED1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>series</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[series]</local-name>
+            <parent-name>[channel_trend.csv]</parent-name>
+            <remote-alias>series</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[channel_trend.csv_063BF93D5D98EDDF64EA317655B53ED1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[channel_trend.csv]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[channel_trend.csv_063BF93D5D98EDDF64EA317655B53ED1]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='channel_trend.csv' datatype='table' name='[__tableau_internal_object_id__].[channel_trend.csv_063BF93D5D98EDDF64EA317655B53ED1]' role='measure' type='quantitative' />
+      <column caption='Month Label' datatype='string' name='[month_label]' role='dimension' type='nominal' />
+      <column caption='Series' datatype='string' name='[series]' role='dimension' type='nominal' />
+      <column caption='Spend Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/channel_trend.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>month_label</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[month_label]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>month_label</remote-alias>
+            <ordinal>0</ordinal>
+            <family>channel_trend.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>34</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[channel_trend.csv_063BF93D5D98EDDF64EA317655B53ED1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>series</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[series]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>series</remote-alias>
+            <ordinal>1</ordinal>
+            <family>channel_trend.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>3</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[channel_trend.csv_063BF93D5D98EDDF64EA317655B53ED1]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <family>channel_trend.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>102</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[channel_trend.csv_063BF93D5D98EDDF64EA317655B53ED1]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='channel_trend.csv' id='channel_trend.csv_063BF93D5D98EDDF64EA317655B53ED1'>
+            <properties context=''>
+              <relation connection='textscan.channel' name='channel_trend.csv' table='[channel_trend#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='month_label' ordinal='0' />
+            <column datatype='string' name='series' ordinal='1' />
+            <column datatype='real' name='spend_eur' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Merchant sectors' inline='true' name='federated.sectors0001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Merchant sectors' name='textscan.sectors'>
+            <connection class='textscan' directory='Data' filename='sectors.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.sectors' name='sectors.csv' table='[sectors#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='merchant_name' ordinal='0' />
+            <column datatype='real' name='spend_eur' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[sectors.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>merchant_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[merchant_name]</local-name>
+            <parent-name>[sectors.csv]</parent-name>
+            <remote-alias>merchant_name</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[sectors.csv_8391F3688B8ABC62BDA04E6A17FED132]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[sectors.csv]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[sectors.csv_8391F3688B8ABC62BDA04E6A17FED132]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='sectors.csv' datatype='table' name='[__tableau_internal_object_id__].[sectors.csv_8391F3688B8ABC62BDA04E6A17FED132]' role='measure' type='quantitative' />
+      <column caption='Merchant Name' datatype='string' name='[merchant_name]' role='dimension' type='nominal' />
+      <column caption='Spend Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/sectors.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>merchant_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[merchant_name]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>merchant_name</remote-alias>
+            <ordinal>0</ordinal>
+            <family>sectors.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>4</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[sectors.csv_8391F3688B8ABC62BDA04E6A17FED132]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <family>sectors.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>4</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[sectors.csv_8391F3688B8ABC62BDA04E6A17FED132]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='sectors.csv' id='sectors.csv_8391F3688B8ABC62BDA04E6A17FED132'>
+            <properties context=''>
+              <relation connection='textscan.sectors' name='sectors.csv' table='[sectors#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='merchant_name' ordinal='0' />
+            <column datatype='real' name='spend_eur' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Merchant subsectors' inline='true' name='federated.subsect0001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Merchant subsectors' name='textscan.subsectors'>
+            <connection class='textscan' directory='Data' filename='subsectors.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.subsectors' name='subsectors.csv' table='[subsectors#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='merchant_name' ordinal='0' />
+            <column datatype='real' name='spend_eur' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[subsectors.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>merchant_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[merchant_name]</local-name>
+            <parent-name>[subsectors.csv]</parent-name>
+            <remote-alias>merchant_name</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[subsectors.csv_6E4E5731F6D5445696B19172BC0AD4B7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[subsectors.csv]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[subsectors.csv_6E4E5731F6D5445696B19172BC0AD4B7]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='subsectors.csv' datatype='table' name='[__tableau_internal_object_id__].[subsectors.csv_6E4E5731F6D5445696B19172BC0AD4B7]' role='measure' type='quantitative' />
+      <column caption='Merchant Name' datatype='string' name='[merchant_name]' role='dimension' type='nominal' />
+      <column caption='Spend Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/subsectors.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>merchant_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[merchant_name]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>merchant_name</remote-alias>
+            <ordinal>0</ordinal>
+            <family>subsectors.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>10</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[subsectors.csv_6E4E5731F6D5445696B19172BC0AD4B7]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <family>subsectors.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[subsectors.csv_6E4E5731F6D5445696B19172BC0AD4B7]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='subsectors.csv' id='subsectors.csv_6E4E5731F6D5445696B19172BC0AD4B7'>
+            <properties context=''>
+              <relation connection='textscan.subsectors' name='subsectors.csv' table='[subsectors#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='merchant_name' ordinal='0' />
+            <column datatype='real' name='spend_eur' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='County card spend' inline='true' name='federated.counties001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='County card spend' name='textscan.counties'>
+            <connection class='textscan' directory='Data' filename='counties.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.counties' name='counties.csv' table='[counties#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='county_name' ordinal='0' />
+            <column datatype='real' name='spend_eur' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[counties.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>county_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[county_name]</local-name>
+            <parent-name>[counties.csv]</parent-name>
+            <remote-alias>county_name</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[counties.csv_AA2F702CD10F994A1BCB299107391445]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[counties.csv]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[counties.csv_AA2F702CD10F994A1BCB299107391445]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='counties.csv' datatype='table' name='[__tableau_internal_object_id__].[counties.csv_AA2F702CD10F994A1BCB299107391445]' role='measure' type='quantitative' />
+      <column caption='County Name' datatype='string' name='[county_name]' role='dimension' type='nominal' />
+      <column caption='Spend Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/counties.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>county_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[county_name]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>county_name</remote-alias>
+            <ordinal>0</ordinal>
+            <family>counties.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>10</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[counties.csv_AA2F702CD10F994A1BCB299107391445]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>spend_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[spend_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>spend_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <family>counties.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[counties.csv_AA2F702CD10F994A1BCB299107391445]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='counties.csv' id='counties.csv_AA2F702CD10F994A1BCB299107391445'>
+            <properties context=''>
+              <relation connection='textscan.counties' name='counties.csv' table='[counties#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='county_name' ordinal='0' />
+            <column datatype='real' name='spend_eur' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='County contactless share' inline='true' name='federated.contactl001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='County contactless share' name='textscan.contactless'>
+            <connection class='textscan' directory='Data' filename='contactless.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.contactless' name='contactless.csv' table='[contactless#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='county_name' ordinal='0' />
+            <column datatype='real' name='contactless_share' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[contactless.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>county_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[county_name]</local-name>
+            <parent-name>[contactless.csv]</parent-name>
+            <remote-alias>county_name</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[contactless.csv_0D79BD60355E2A4A50C048FDBF43C8F5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contactless_share</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[contactless_share]</local-name>
+            <parent-name>[contactless.csv]</parent-name>
+            <remote-alias>contactless_share</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[contactless.csv_0D79BD60355E2A4A50C048FDBF43C8F5]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='contactless.csv' datatype='table' name='[__tableau_internal_object_id__].[contactless.csv_0D79BD60355E2A4A50C048FDBF43C8F5]' role='measure' type='quantitative' />
+      <column caption='County Name' datatype='string' name='[county_name]' role='dimension' type='nominal' />
+      <column caption='Contactless Share' datatype='real' default-format='p0.0%' name='[contactless_share]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/contactless.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>county_name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[county_name]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>county_name</remote-alias>
+            <ordinal>0</ordinal>
+            <family>contactless.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>10</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[contactless.csv_0D79BD60355E2A4A50C048FDBF43C8F5]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>contactless_share</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[contactless_share]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>contactless_share</remote-alias>
+            <ordinal>1</ordinal>
+            <family>contactless.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <approx-count>10</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[contactless.csv_0D79BD60355E2A4A50C048FDBF43C8F5]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='contactless.csv' id='contactless.csv_0D79BD60355E2A4A50C048FDBF43C8F5'>
+            <properties context=''>
+              <relation connection='textscan.contactless' name='contactless.csv' table='[contactless#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='county_name' ordinal='0' />
+            <column datatype='real' name='contactless_share' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Card fraud value' inline='true' name='federated.fraudval001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Card fraud value' name='textscan.fraudvalue'>
+            <connection class='textscan' directory='Data' filename='fraud_value.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.fraudvalue' name='fraud_value.csv' table='[fraud_value#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='report_year' ordinal='0' />
+            <column datatype='real' name='fraud_eur' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[fraud_value.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>report_year</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[report_year]</local-name>
+            <parent-name>[fraud_value.csv]</parent-name>
+            <remote-alias>report_year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_value.csv_9919BCDD91CC0B332A187720B27E411B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[fraud_value.csv]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_value.csv_9919BCDD91CC0B332A187720B27E411B]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='fraud_value.csv' datatype='table' name='[__tableau_internal_object_id__].[fraud_value.csv_9919BCDD91CC0B332A187720B27E411B]' role='measure' type='quantitative' />
+      <column caption='Report Year' datatype='string' name='[report_year]' role='dimension' type='nominal' />
+      <column caption='Fraud Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/fraud_value.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>report_year</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[report_year]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>report_year</remote-alias>
+            <ordinal>0</ordinal>
+            <family>fraud_value.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>4</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_value.csv_9919BCDD91CC0B332A187720B27E411B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <family>fraud_value.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>4</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_value.csv_9919BCDD91CC0B332A187720B27E411B]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='fraud_value.csv' id='fraud_value.csv_9919BCDD91CC0B332A187720B27E411B'>
+            <properties context=''>
+              <relation connection='textscan.fraudvalue' name='fraud_value.csv' table='[fraud_value#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='report_year' ordinal='0' />
+            <column datatype='real' name='fraud_eur' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Card fraud rate' inline='true' name='federated.fraudrat001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Card fraud rate' name='textscan.fraudrate'>
+            <connection class='textscan' directory='Data' filename='fraud_rate.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.fraudrate' name='fraud_rate.csv' table='[fraud_rate#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='report_year' ordinal='0' />
+            <column datatype='real' name='fraud_rate' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[fraud_rate.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>report_year</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[report_year]</local-name>
+            <parent-name>[fraud_rate.csv]</parent-name>
+            <remote-alias>report_year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_rate.csv_AC70FC7F3279841B593ABFC3CF4DDC49]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_rate]</local-name>
+            <parent-name>[fraud_rate.csv]</parent-name>
+            <remote-alias>fraud_rate</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_rate.csv_AC70FC7F3279841B593ABFC3CF4DDC49]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='fraud_rate.csv' datatype='table' name='[__tableau_internal_object_id__].[fraud_rate.csv_AC70FC7F3279841B593ABFC3CF4DDC49]' role='measure' type='quantitative' />
+      <column caption='Report Year' datatype='string' name='[report_year]' role='dimension' type='nominal' />
+      <column caption='Fraud Rate' datatype='real' default-format='p0.000%' name='[fraud_rate]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/fraud_rate.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>report_year</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[report_year]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>report_year</remote-alias>
+            <ordinal>0</ordinal>
+            <family>fraud_rate.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>4</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_rate.csv_AC70FC7F3279841B593ABFC3CF4DDC49]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_rate</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_rate]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fraud_rate</remote-alias>
+            <ordinal>1</ordinal>
+            <family>fraud_rate.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Avg</aggregation>
+            <approx-count>4</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_rate.csv_AC70FC7F3279841B593ABFC3CF4DDC49]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='fraud_rate.csv' id='fraud_rate.csv_AC70FC7F3279841B593ABFC3CF4DDC49'>
+            <properties context=''>
+              <relation connection='textscan.fraudrate' name='fraud_rate.csv' table='[fraud_rate#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='report_year' ordinal='0' />
+            <column datatype='real' name='fraud_rate' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Published payment fraud' inline='true' name='federated.fraudtyp001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Published payment fraud' name='textscan.fraudtypes'>
+            <connection class='textscan' directory='Data' filename='fraud_types.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.fraudtypes' name='fraud_types.csv' table='[fraud_types#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='transaction_type' ordinal='0' />
+            <column datatype='real' name='fraud_eur' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[fraud_types.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>transaction_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[transaction_type]</local-name>
+            <parent-name>[fraud_types.csv]</parent-name>
+            <remote-alias>transaction_type</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_types.csv_C782563413E737EC97828B012845D3FF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[fraud_types.csv]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_types.csv_C782563413E737EC97828B012845D3FF]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='fraud_types.csv' datatype='table' name='[__tableau_internal_object_id__].[fraud_types.csv_C782563413E737EC97828B012845D3FF]' role='measure' type='quantitative' />
+      <column caption='Transaction Type' datatype='string' name='[transaction_type]' role='dimension' type='nominal' />
+      <column caption='Fraud Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/fraud_types.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>transaction_type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[transaction_type]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>transaction_type</remote-alias>
+            <ordinal>0</ordinal>
+            <family>fraud_types.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>3</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_types.csv_C782563413E737EC97828B012845D3FF]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>1</ordinal>
+            <family>fraud_types.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>3</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_types.csv_C782563413E737EC97828B012845D3FF]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='fraud_types.csv' id='fraud_types.csv_C782563413E737EC97828B012845D3FF'>
+            <properties context=''>
+              <relation connection='textscan.fraudtypes' name='fraud_types.csv' table='[fraud_types#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='transaction_type' ordinal='0' />
+            <column datatype='real' name='fraud_eur' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Domestic card fraud channel' inline='true' name='federated.fraudchn001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Domestic card fraud channel' name='textscan.fraudchannel'>
+            <connection class='textscan' directory='Data' filename='fraud_channel.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.fraudchannel' name='fraud_channel.csv' table='[fraud_channel#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='report_year' ordinal='0' />
+            <column datatype='string' name='remote_channel' ordinal='1' />
+            <column datatype='real' name='fraud_eur' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[fraud_channel.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>report_year</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[report_year]</local-name>
+            <parent-name>[fraud_channel.csv]</parent-name>
+            <remote-alias>report_year</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_channel.csv_C8F7D5A8C762898E3843ED62E51AE37A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>remote_channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[remote_channel]</local-name>
+            <parent-name>[fraud_channel.csv]</parent-name>
+            <remote-alias>remote_channel</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_channel.csv_C8F7D5A8C762898E3843ED62E51AE37A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[fraud_channel.csv]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_channel.csv_C8F7D5A8C762898E3843ED62E51AE37A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='fraud_channel.csv' datatype='table' name='[__tableau_internal_object_id__].[fraud_channel.csv_C8F7D5A8C762898E3843ED62E51AE37A]' role='measure' type='quantitative' />
+      <column caption='Report Year' datatype='string' name='[report_year]' role='dimension' type='nominal' />
+      <column caption='Remote Channel' datatype='string' name='[remote_channel]' role='dimension' type='nominal' />
+      <column caption='Fraud Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/fraud_channel.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>report_year</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[report_year]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>report_year</remote-alias>
+            <ordinal>0</ordinal>
+            <family>fraud_channel.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>4</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_channel.csv_C8F7D5A8C762898E3843ED62E51AE37A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>remote_channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[remote_channel]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>remote_channel</remote-alias>
+            <ordinal>1</ordinal>
+            <family>fraud_channel.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>2</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_channel.csv_C8F7D5A8C762898E3843ED62E51AE37A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <family>fraud_channel.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>8</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_channel.csv_C8F7D5A8C762898E3843ED62E51AE37A]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='fraud_channel.csv' id='fraud_channel.csv_C8F7D5A8C762898E3843ED62E51AE37A'>
+            <properties context=''>
+              <relation connection='textscan.fraudchannel' name='fraud_channel.csv' table='[fraud_channel#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='report_year' ordinal='0' />
+            <column datatype='string' name='remote_channel' ordinal='1' />
+            <column datatype='real' name='fraud_eur' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Domestic card fraud SCA' inline='true' name='federated.fraudsca001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Domestic card fraud SCA' name='textscan.fraudsca'>
+            <connection class='textscan' directory='Data' filename='fraud_sca.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.fraudsca' name='fraud_sca.csv' table='[fraud_sca#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='remote_channel' ordinal='0' />
+            <column datatype='string' name='sca_status' ordinal='1' />
+            <column datatype='real' name='fraud_eur' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[fraud_sca.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>remote_channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[remote_channel]</local-name>
+            <parent-name>[fraud_sca.csv]</parent-name>
+            <remote-alias>remote_channel</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_sca.csv_AEA465CE2631F8B556F06E070F22FD27]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sca_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sca_status]</local-name>
+            <parent-name>[fraud_sca.csv]</parent-name>
+            <remote-alias>sca_status</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_sca.csv_AEA465CE2631F8B556F06E070F22FD27]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[fraud_sca.csv]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_sca.csv_AEA465CE2631F8B556F06E070F22FD27]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='fraud_sca.csv' datatype='table' name='[__tableau_internal_object_id__].[fraud_sca.csv_AEA465CE2631F8B556F06E070F22FD27]' role='measure' type='quantitative' />
+      <column caption='Remote Channel' datatype='string' name='[remote_channel]' role='dimension' type='nominal' />
+      <column caption='Sca Status' datatype='string' name='[sca_status]' role='dimension' type='nominal' />
+      <column caption='Fraud Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/fraud_sca.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>remote_channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[remote_channel]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>remote_channel</remote-alias>
+            <ordinal>0</ordinal>
+            <family>fraud_sca.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>2</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_sca.csv_AEA465CE2631F8B556F06E070F22FD27]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sca_status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[sca_status]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>sca_status</remote-alias>
+            <ordinal>1</ordinal>
+            <family>fraud_sca.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>2</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_sca.csv_AEA465CE2631F8B556F06E070F22FD27]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <family>fraud_sca.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>4</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_sca.csv_AEA465CE2631F8B556F06E070F22FD27]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='fraud_sca.csv' id='fraud_sca.csv_AEA465CE2631F8B556F06E070F22FD27'>
+            <properties context=''>
+              <relation connection='textscan.fraudsca' name='fraud_sca.csv' table='[fraud_sca#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='remote_channel' ordinal='0' />
+            <column datatype='string' name='sca_status' ordinal='1' />
+            <column datatype='real' name='fraud_eur' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Domestic card fraud function' inline='true' name='federated.fraudfn0001' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Domestic card fraud function' name='textscan.fraudfunction'>
+            <connection class='textscan' directory='Data' filename='fraud_function.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.fraudfunction' name='fraud_function.csv' table='[fraud_function#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='remote_channel' ordinal='0' />
+            <column datatype='string' name='card_function' ordinal='1' />
+            <column datatype='real' name='fraud_eur' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[fraud_function.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>remote_channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[remote_channel]</local-name>
+            <parent-name>[fraud_function.csv]</parent-name>
+            <remote-alias>remote_channel</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_function.csv_A29171510E231384AA60DB938DA37F27]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>card_function</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[card_function]</local-name>
+            <parent-name>[fraud_function.csv]</parent-name>
+            <remote-alias>card_function</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_function.csv_A29171510E231384AA60DB938DA37F27]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[fraud_function.csv]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_function.csv_A29171510E231384AA60DB938DA37F27]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='fraud_function.csv' datatype='table' name='[__tableau_internal_object_id__].[fraud_function.csv_A29171510E231384AA60DB938DA37F27]' role='measure' type='quantitative' />
+      <column caption='Remote Channel' datatype='string' name='[remote_channel]' role='dimension' type='nominal' />
+      <column caption='Card Function' datatype='string' name='[card_function]' role='dimension' type='nominal' />
+      <column caption='Fraud Eur' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/Extracts/fraud_function.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/28/2026 07:43:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+          <metadata-record class='column'>
+            <remote-name>remote_channel</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[remote_channel]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>remote_channel</remote-alias>
+            <ordinal>0</ordinal>
+            <family>fraud_function.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>2</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_function.csv_A29171510E231384AA60DB938DA37F27]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>card_function</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[card_function]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>card_function</remote-alias>
+            <ordinal>1</ordinal>
+            <family>fraud_function.csv</family>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>2</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[fraud_function.csv_A29171510E231384AA60DB938DA37F27]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>fraud_eur</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[fraud_eur]</local-name>
+            <parent-name>[Extract]</parent-name>
+            <remote-alias>fraud_eur</remote-alias>
+            <ordinal>2</ordinal>
+            <family>fraud_function.csv</family>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <approx-count>4</approx-count>
+            <contains-null>true</contains-null>
+            <object-id>[fraud_function.csv_A29171510E231384AA60DB938DA37F27]</object-id>
+          </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Ireland&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='fraud_function.csv' id='fraud_function.csv_A29171510E231384AA60DB938DA37F27'>
+            <properties context=''>
+              <relation connection='textscan.fraudfunction' name='fraud_function.csv' table='[fraud_function#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US'>
+            <column datatype='string' name='remote_channel' ordinal='0' />
+            <column datatype='string' name='card_function' ordinal='1' />
+            <column datatype='real' name='fraud_eur' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Household card spend'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Household card spend' name='federated.spendtrend01' />
+          </datasources>
+          <datasource-dependencies datasource='federated.spendtrend01'>
+            <column caption='Month' datatype='string' name='[month_label]' role='dimension' type='nominal' />
+            <column-instance column='[month_label]' derivation='None' name='[none:month_label:nk]' pivot='key' type='nominal' />
+            <column caption='Spend' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+            <column-instance column='[spend_eur]' derivation='Sum' name='[sum:spend_eur:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+          </pane>
+        </panes>
+        <rows>[federated.spendtrend01].[sum:spend_eur:qk]</rows>
+        <cols>[federated.spendtrend01].[none:month_label:nk]</cols>
+      </table>
+      <simple-id uuid='{11111111-1111-1111-1111-111111111111}' />
+    </worksheet>
+    <worksheet name='Online, POS and overseas spend'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Domestic and overseas channels' name='federated.channeltr01' />
+          </datasources>
+          <datasource-dependencies datasource='federated.channeltr01'>
+            <column caption='Month' datatype='string' name='[month_label]' role='dimension' type='nominal' />
+            <column-instance column='[month_label]' derivation='None' name='[none:month_label:nk]' pivot='key' type='nominal' />
+            <column caption='Spend' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+            <column-instance column='[spend_eur]' derivation='Sum' name='[sum:spend_eur:qk]' pivot='key' type='quantitative' />
+            <column caption='Channel' datatype='string' name='[series]' role='dimension' type='nominal' />
+            <column-instance column='[series]' derivation='None' name='[none:series:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.channeltr01].[none:series:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.channeltr01].[sum:spend_eur:qk]</rows>
+        <cols>[federated.channeltr01].[none:month_label:nk]</cols>
+      </table>
+      <simple-id uuid='{11111111-1111-1111-1111-111111111112}' />
+    </worksheet>
+    <worksheet name='Spend by sector'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Merchant sectors' name='federated.sectors0001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.sectors0001'>
+            <column caption='Sector' datatype='string' name='[merchant_name]' role='dimension' type='nominal' />
+            <column-instance column='[merchant_name]' derivation='None' name='[none:merchant_name:nk]' pivot='key' type='nominal' />
+            <column caption='Spend' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+            <column-instance column='[spend_eur]' derivation='Sum' name='[sum:spend_eur:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='manual' column='[federated.sectors0001].[none:merchant_name:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Retail&quot;</bucket>
+              <bucket>&quot;Services&quot;</bucket>
+              <bucket>&quot;Social&quot;</bucket>
+              <bucket>&quot;Misc&quot;</bucket>
+            </dictionary>
+          </sort>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.sectors0001].[none:merchant_name:nk]</rows>
+        <cols>[federated.sectors0001].[sum:spend_eur:qk]</cols>
+      </table>
+      <simple-id uuid='{11111111-1111-1111-1111-111111111113}' />
+    </worksheet>
+    <worksheet name='Largest merchant categories'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Merchant subsectors' name='federated.subsect0001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.subsect0001'>
+            <column caption='Category' datatype='string' name='[merchant_name]' role='dimension' type='nominal' />
+            <column-instance column='[merchant_name]' derivation='None' name='[none:merchant_name:nk]' pivot='key' type='nominal' />
+            <column caption='Spend' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+            <column-instance column='[spend_eur]' derivation='Sum' name='[sum:spend_eur:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='manual' column='[federated.subsect0001].[none:merchant_name:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Groceries/Perishables&quot;</bucket>
+              <bucket>&quot;Financial Services&quot;</bucket>
+              <bucket>&quot;Restaurants/Dining&quot;</bucket>
+              <bucket>&quot;Consumer Durables&quot;</bucket>
+              <bucket>&quot;Transport&quot;</bucket>
+              <bucket>&quot;Automotive&quot;</bucket>
+              <bucket>&quot;Clothing&quot;</bucket>
+              <bucket>&quot;Entertainment&quot;</bucket>
+              <bucket>&quot;Hardware&quot;</bucket>
+              <bucket>&quot;Accommodation&quot;</bucket>
+            </dictionary>
+          </sort>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.subsect0001].[none:merchant_name:nk]</rows>
+        <cols>[federated.subsect0001].[sum:spend_eur:qk]</cols>
+      </table>
+      <simple-id uuid='{11111111-1111-1111-1111-111111111114}' />
+    </worksheet>
+    <worksheet name='Card spend by county'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='County card spend' name='federated.counties001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.counties001'>
+            <column caption='County' datatype='string' name='[county_name]' role='dimension' type='nominal' />
+            <column-instance column='[county_name]' derivation='None' name='[none:county_name:nk]' pivot='key' type='nominal' />
+            <column caption='Spend' datatype='real' default-format='c&quot;€&quot;#,##0' name='[spend_eur]' role='measure' type='quantitative' />
+            <column-instance column='[spend_eur]' derivation='Sum' name='[sum:spend_eur:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='manual' column='[federated.counties001].[none:county_name:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Dublin&quot;</bucket>
+              <bucket>&quot;Cork&quot;</bucket>
+              <bucket>&quot;Galway&quot;</bucket>
+              <bucket>&quot;Limerick&quot;</bucket>
+              <bucket>&quot;Kildare&quot;</bucket>
+              <bucket>&quot;Meath&quot;</bucket>
+              <bucket>&quot;Clare&quot;</bucket>
+              <bucket>&quot;Louth&quot;</bucket>
+              <bucket>&quot;Wexford&quot;</bucket>
+              <bucket>&quot;Kerry&quot;</bucket>
+            </dictionary>
+          </sort>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.counties001].[none:county_name:nk]</rows>
+        <cols>[federated.counties001].[sum:spend_eur:qk]</cols>
+      </table>
+      <simple-id uuid='{11111111-1111-1111-1111-111111111115}' />
+    </worksheet>
+    <worksheet name='Contactless share by county'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='County contactless share' name='federated.contactl001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.contactl001'>
+            <column caption='County' datatype='string' name='[county_name]' role='dimension' type='nominal' />
+            <column-instance column='[county_name]' derivation='None' name='[none:county_name:nk]' pivot='key' type='nominal' />
+            <column caption='Contactless share' datatype='real' default-format='p0.0%' name='[contactless_share]' role='measure' type='quantitative' />
+            <column-instance column='[contactless_share]' derivation='Sum' name='[sum:contactless_share:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='manual' column='[federated.contactl001].[none:county_name:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Meath&quot;</bucket>
+              <bucket>&quot;Kildare&quot;</bucket>
+              <bucket>&quot;Wexford&quot;</bucket>
+              <bucket>&quot;Kerry&quot;</bucket>
+              <bucket>&quot;Limerick&quot;</bucket>
+              <bucket>&quot;Galway&quot;</bucket>
+              <bucket>&quot;Cork&quot;</bucket>
+              <bucket>&quot;Louth&quot;</bucket>
+              <bucket>&quot;Clare&quot;</bucket>
+              <bucket>&quot;Dublin&quot;</bucket>
+            </dictionary>
+          </sort>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.contactl001].[none:county_name:nk]</rows>
+        <cols>[federated.contactl001].[sum:contactless_share:qk]</cols>
+      </table>
+      <simple-id uuid='{11111111-1111-1111-1111-111111111116}' />
+    </worksheet>
+    <worksheet name='Card fraud value by year'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Card fraud value' name='federated.fraudval001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.fraudval001'>
+            <column caption='Year' datatype='string' name='[report_year]' role='dimension' type='nominal' />
+            <column-instance column='[report_year]' derivation='None' name='[none:report_year:nk]' pivot='key' type='nominal' />
+            <column caption='Fraud value' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+            <column-instance column='[fraud_eur]' derivation='Sum' name='[sum:fraud_eur:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='manual' column='[federated.fraudval001].[none:report_year:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;2022&quot;</bucket>
+              <bucket>&quot;2023&quot;</bucket>
+              <bucket>&quot;2024&quot;</bucket>
+              <bucket>&quot;2025&quot;</bucket>
+            </dictionary>
+          </sort>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.fraudval001].[none:report_year:nk]</rows>
+        <cols>[federated.fraudval001].[sum:fraud_eur:qk]</cols>
+      </table>
+      <simple-id uuid='{22222222-2222-2222-2222-222222222221}' />
+    </worksheet>
+    <worksheet name='Card fraud rate by year'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Card fraud rate' name='federated.fraudrat001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.fraudrat001'>
+            <column caption='Year' datatype='string' name='[report_year]' role='dimension' type='nominal' />
+            <column-instance column='[report_year]' derivation='None' name='[none:report_year:nk]' pivot='key' type='nominal' />
+            <column caption='Fraud rate' datatype='real' default-format='p0.000%' name='[fraud_rate]' role='measure' type='quantitative' />
+            <column-instance column='[fraud_rate]' derivation='Sum' name='[sum:fraud_rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+          </pane>
+        </panes>
+        <rows>[federated.fraudrat001].[sum:fraud_rate:qk]</rows>
+        <cols>[federated.fraudrat001].[none:report_year:nk]</cols>
+      </table>
+      <simple-id uuid='{22222222-2222-2222-2222-222222222222}' />
+    </worksheet>
+    <worksheet name='Published fraud by payment type'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Published payment fraud' name='federated.fraudtyp001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.fraudtyp001'>
+            <column caption='Payment type' datatype='string' name='[transaction_type]' role='dimension' type='nominal' />
+            <column-instance column='[transaction_type]' derivation='None' name='[none:transaction_type:nk]' pivot='key' type='nominal' />
+            <column caption='Fraud value' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+            <column-instance column='[fraud_eur]' derivation='Sum' name='[sum:fraud_eur:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <sort class='manual' column='[federated.fraudtyp001].[none:transaction_type:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Credit transfers&quot;</bucket>
+              <bucket>&quot;Card payments&quot;</bucket>
+              <bucket>&quot;Cash withdrawals&quot;</bucket>
+            </dictionary>
+          </sort>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+          </pane>
+        </panes>
+        <rows>[federated.fraudtyp001].[none:transaction_type:nk]</rows>
+        <cols>[federated.fraudtyp001].[sum:fraud_eur:qk]</cols>
+      </table>
+      <simple-id uuid='{22222222-2222-2222-2222-222222222223}' />
+    </worksheet>
+    <worksheet name='Domestic online and POS fraud'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Domestic card fraud channel' name='federated.fraudchn001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.fraudchn001'>
+            <column caption='Year' datatype='string' name='[report_year]' role='dimension' type='nominal' />
+            <column-instance column='[report_year]' derivation='None' name='[none:report_year:nk]' pivot='key' type='nominal' />
+            <column caption='Fraud value' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+            <column-instance column='[fraud_eur]' derivation='Sum' name='[sum:fraud_eur:qk]' pivot='key' type='quantitative' />
+            <column caption='Channel' datatype='string' name='[remote_channel]' role='dimension' type='nominal' />
+            <column-instance column='[remote_channel]' derivation='None' name='[none:remote_channel:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.fraudchn001].[none:remote_channel:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.fraudchn001].[sum:fraud_eur:qk]</rows>
+        <cols>[federated.fraudchn001].[none:report_year:nk]</cols>
+      </table>
+      <simple-id uuid='{22222222-2222-2222-2222-222222222224}' />
+    </worksheet>
+    <worksheet name='SCA and non-SCA card fraud'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Domestic card fraud SCA' name='federated.fraudsca001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.fraudsca001'>
+            <column caption='Channel' datatype='string' name='[remote_channel]' role='dimension' type='nominal' />
+            <column-instance column='[remote_channel]' derivation='None' name='[none:remote_channel:nk]' pivot='key' type='nominal' />
+            <column caption='Fraud value' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+            <column-instance column='[fraud_eur]' derivation='Sum' name='[sum:fraud_eur:qk]' pivot='key' type='quantitative' />
+            <column caption='Authentication' datatype='string' name='[sca_status]' role='dimension' type='nominal' />
+            <column-instance column='[sca_status]' derivation='None' name='[none:sca_status:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <sort class='manual' column='[federated.fraudsca001].[none:remote_channel:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Online&quot;</bucket>
+              <bucket>&quot;POS&quot;</bucket>
+            </dictionary>
+          </sort>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.fraudsca001].[none:sca_status:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.fraudsca001].[none:remote_channel:nk]</rows>
+        <cols>[federated.fraudsca001].[sum:fraud_eur:qk]</cols>
+      </table>
+      <simple-id uuid='{22222222-2222-2222-2222-222222222225}' />
+    </worksheet>
+    <worksheet name='Debit and credit card fraud'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Domestic card fraud function' name='federated.fraudfn0001' />
+          </datasources>
+          <datasource-dependencies datasource='federated.fraudfn0001'>
+            <column caption='Channel' datatype='string' name='[remote_channel]' role='dimension' type='nominal' />
+            <column-instance column='[remote_channel]' derivation='None' name='[none:remote_channel:nk]' pivot='key' type='nominal' />
+            <column caption='Fraud value' datatype='real' default-format='c&quot;€&quot;#,##0' name='[fraud_eur]' role='measure' type='quantitative' />
+            <column-instance column='[fraud_eur]' derivation='Sum' name='[sum:fraud_eur:qk]' pivot='key' type='quantitative' />
+            <column caption='Card type' datatype='string' name='[card_function]' role='dimension' type='nominal' />
+            <column-instance column='[card_function]' derivation='None' name='[none:card_function:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <sort class='manual' column='[federated.fraudfn0001].[none:remote_channel:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Online&quot;</bucket>
+              <bucket>&quot;POS&quot;</bucket>
+            </dictionary>
+          </sort>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.fraudfn0001].[none:card_function:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.fraudfn0001].[none:remote_channel:nk]</rows>
+        <cols>[federated.fraudfn0001].[sum:fraud_eur:qk]</cols>
+      </table>
+      <simple-id uuid='{22222222-2222-2222-2222-222222222226}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Ireland Household Card Spending'>
+      <style />
+      <size maxheight='1000' maxwidth='1600' minheight='1000' minwidth='1600' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+            <zone h='5200' id='10' type-v2='text' w='98400' x='800' y='600'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='18'>Ireland Household Card Spending&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>Central Bank of Ireland. Personal cards issued to Irish households. October 2026.</run>
+              </formatted-text>
+            </zone>
+            <zone h='9000' id='11' type-v2='text' w='24600' x='800' y='6200'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='16'>€9.54bn&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>October 2026 card spend</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#e6f0f7' />
+              </zone-style>
+            </zone>
+            <zone h='9000' id='12' type-v2='text' w='24600' x='25400' y='6200'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='16'>-3.19%&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>Spend versus October 2025</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#f7efe6' />
+              </zone-style>
+            </zone>
+            <zone h='9000' id='13' type-v2='text' w='24600' x='50000' y='6200'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='16'>€1.88bn&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>Groceries and perishables</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#e8f5ef' />
+              </zone-style>
+            </zone>
+            <zone h='9000' id='14' type-v2='text' w='24600' x='74600' y='6200'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='16'>-37.3%&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>Domestic financial-services spend</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#f8eaea' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='21' name='Household card spend' w='49200' x='800' y='16000'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='22' name='Online, POS and overseas spend' w='49200' x='50000' y='16000'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='23' name='Spend by sector' w='32800' x='800' y='43600'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='24' name='Largest merchant categories' w='32800' x='33600' y='43600'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='25' name='Card spend by county' w='32800' x='66400' y='43600'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='26' name='Contactless share by county' w='98400' x='800' y='71200'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+            <format attr='background-color' value='#f4f7fb' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{55555555-5555-5555-5555-555555555551}' />
+    </dashboard>
+    <dashboard enable-sort-zone-taborder='true' name='Ireland Payment Fraud Monitor'>
+      <style />
+      <size maxheight='1000' maxwidth='1600' minheight='1000' minwidth='1600' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+            <zone h='5200' id='10' type-v2='text' w='98400' x='800' y='600'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='18'>Ireland Payment Fraud Monitor&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>Central Bank of Ireland. Irish resident payment service providers. 2025.</run>
+              </formatted-text>
+            </zone>
+            <zone h='9000' id='11' type-v2='text' w='24600' x='800' y='6200'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='16'>€51.01m&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>Card payment fraud in 2025</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#f8eaea' />
+              </zone-style>
+            </zone>
+            <zone h='9000' id='12' type-v2='text' w='24600' x='25400' y='6200'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='16'>0.027%&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>Card fraud rate by value</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#e6f0f7' />
+              </zone-style>
+            </zone>
+            <zone h='9000' id='13' type-v2='text' w='24600' x='50000' y='6200'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='16'>€83.34m&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>Credit-transfer fraud in 2025</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#f7efe6' />
+              </zone-style>
+            </zone>
+            <zone h='9000' id='14' type-v2='text' w='24600' x='74600' y='6200'>
+              <formatted-text>
+                <run bold='true' fontcolor='#102a43' fontname='Tableau Semibold' fontsize='16'>429k&#10;</run>
+                <run fontcolor='#486581' fontsize='10'>Fraudulent card payments</run>
+              </formatted-text>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#e8f5ef' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='21' name='Card fraud value by year' w='49200' x='800' y='16000'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='22' name='Card fraud rate by year' w='49200' x='50000' y='16000'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='23' name='Published fraud by payment type' w='49200' x='800' y='43600'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='24' name='Domestic online and POS fraud' w='49200' x='50000' y='43600'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='25' name='SCA and non-SCA card fraud' w='49200' x='800' y='71200'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+            <zone h='27000' id='26' name='Debit and credit card fraud' w='49200' x='50000' y='71200'>
+              <zone-style>
+                <format attr='border-color' value='#d9e2ec' />
+                <format attr='border-style' value='solid' />
+                <format attr='border-width' value='1' />
+                <format attr='margin' value='4' />
+                <format attr='background-color' value='#ffffff' />
+              </zone-style>
+            </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+            <format attr='background-color' value='#f4f7fb' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{55555555-5555-5555-5555-555555555552}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Household card spend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{66666666-6666-6666-6666-666666666661}' />
+    </window>
+    <window class='worksheet' name='Online, POS and overseas spend'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{66666666-6666-6666-6666-666666666662}' />
+    </window>
+    <window class='worksheet' name='Spend by sector'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{66666666-6666-6666-6666-666666666663}' />
+    </window>
+    <window class='worksheet' name='Largest merchant categories'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{66666666-6666-6666-6666-666666666664}' />
+    </window>
+    <window class='worksheet' name='Card spend by county'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{66666666-6666-6666-6666-666666666665}' />
+    </window>
+    <window class='worksheet' name='Contactless share by county'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{66666666-6666-6666-6666-666666666666}' />
+    </window>
+    <window class='worksheet' name='Card fraud value by year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{77777777-7777-7777-7777-777777777771}' />
+    </window>
+    <window class='worksheet' name='Card fraud rate by year'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{77777777-7777-7777-7777-777777777772}' />
+    </window>
+    <window class='worksheet' name='Published fraud by payment type'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{77777777-7777-7777-7777-777777777773}' />
+    </window>
+    <window class='worksheet' name='Domestic online and POS fraud'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{77777777-7777-7777-7777-777777777774}' />
+    </window>
+    <window class='worksheet' name='SCA and non-SCA card fraud'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{77777777-7777-7777-7777-777777777775}' />
+    </window>
+    <window class='worksheet' name='Debit and credit card fraud'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{77777777-7777-7777-7777-777777777776}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Ireland Household Card Spending'>
+      <viewpoints>
+        <viewpoint name='Household card spend' />
+        <viewpoint name='Online, POS and overseas spend' />
+        <viewpoint name='Spend by sector' />
+        <viewpoint name='Largest merchant categories' />
+        <viewpoint name='Card spend by county' />
+        <viewpoint name='Contactless share by county' />
+      </viewpoints>
+      <active id='21' />
+      <simple-id uuid='{AAAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAA1}' />
+    </window>
+    <window class='dashboard' name='Ireland Payment Fraud Monitor'>
+      <viewpoints>
+        <viewpoint name='Card fraud value by year' />
+        <viewpoint name='Card fraud rate by year' />
+        <viewpoint name='Published fraud by payment type' />
+        <viewpoint name='Domestic online and POS fraud' />
+        <viewpoint name='SCA and non-SCA card fraud' />
+        <viewpoint name='Debit and credit card fraud' />
+      </viewpoints>
+      <active id='21' />
+      <simple-id uuid='{AAAAAAAA-AAAA-AAAA-AAAA-AAAAAAAAAAA2}' />
+    </window>
+  </windows>
+</workbook>

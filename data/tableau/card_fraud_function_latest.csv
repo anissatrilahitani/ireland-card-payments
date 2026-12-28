@@ -1,0 +1,9 @@
+remote_channel,card_function,unit_measure,observation
+Online,Credit card,EUR,1596313.09
+Online,Credit card,PN,16142.0
+Online,Debit card,EUR,8512437.49
+Online,Debit card,PN,96949.0
+POS,Credit card,EUR,340480.89
+POS,Credit card,PN,3217.0
+POS,Debit card,EUR,2086485.56
+POS,Debit card,PN,25175.0

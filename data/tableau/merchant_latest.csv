@@ -1,0 +1,353 @@
+merchant_code,merchant_name,spend_eur,spend_volume
+RETAIL,Retail,4424731517.21,146421402.0
+SERVICES,Services,3479017218.74,46727740.0
+GRCRS,Groceries/Perishables,1876118481.77,80115753.0
+FINSVC,Financial Services,1512119082.67,9364692.0
+SOCIAL,Social,1371085081.85,64895394.0
+5411,Groceries and supermarkets,1295757762.01,50613332.0
+RSTRNT,Restaurants/Dining,900490740.06,51204959.0
+CNSDUR,Consumer Durables,693553148.52,18359313.0
+TRANS,Transport,651889702.42,18083070.0
+AUTO,Automotive,605667544.57,20247444.0
+CLTHG,Clothing,437832120.26,7022247.0
+5812,Eating places and restaurants,430134186.53,19965100.0
+5541,Service stations (with or without ancillary services),420207995.62,18137602.0
+ENTRT,Entertainment,395297658.8,11440918.0
+HRDWR,Hardware,373730838.32,3969547.0
+ACCMD,Accommodation,312247544.86,3714033.0
+7011,"Lodging - hotels, motels and resorts",281458959.39,3426129.0
+MISC,Misc,266154380.4,2751008.0
+PRFSVC,Professional Services,252879968.33,4664262.0
+4829,Wire transfers and money orders,247382975.2,1506068.0
+GOVSV,Government Services,236937904.87,1875390.0
+UTLTS,Utilities,236817076.27,6263519.0
+HEALTH,Health,236424243.18,2285549.0
+5814,Fast food restaurants,231759577.96,16125441.0
+5813,"Drinking places (alcoholic beverages) - bars, taverns, night-clubs, cocktail lounges and discotheques",222168501.98,12779170.0
+7995,"Betting, including Lottery Tickets, Casino Gaming Chips, Off-Track Betting, and Wagers at Race Tracks",211523698.02,6992415.0
+ELCGDS,Electrical Goods,206983380.47,3271772.0
+5499,Miscellaneous food shops - convenience and speciality retail outlets,201452181.14,15304054.0
+9399,Government services - not elsewhere classified,193851843.23,1191536.0
+4722,Travel agencies and tour operators,186873184.52,554892.0
+G300,Airlines (codes between 3000 and 3350),181217869.12,1041345.0
+5912,Drug stores and pharmacies,178932619.94,6261575.0
+5311,Department stores,161233826.13,3288081.0
+6300,"Insurance sales, underwriting and premiums",155454606.66,486343.0
+5999,Miscellaneous and speciality retail outlets,146081473.03,4060613.0
+5651,Family clothing shops,143513185.21,3120753.0
+5691,Men`s and women`s clothing shops,120306096.51,1636019.0
+5712,"Furniture, home furnishings and equipment shops and manufacturers, except appliances",119946222.3,617472.0
+5734,Computer software outlets,113200584.97,2588394.0
+0EDU,Education,112568597.33,795215.0
+4900,"Utilities - electric, gas, water and sanitary",95354121.87,1525519.0
+AGRI,Agricultural,91108197.86,933608.0
+5399,Miscellaneous general merchandise,86376441.64,2157276.0
+7230,Barber and Beauty Shops,75469035.41,1627872.0
+MMBR,Memberships,75296682.99,2249517.0
+4814,"Telecommunication services, including local and long distance calls, credit card calls, calls through use of magnetic stripe reading telephones and faxes",73702602.95,2335018.0
+7922,Theatrical producers (except motion pictures) and ticket agencies,69125852.86,1058210.0
+0763,Agricultural Cooperatives,65411765.18,676753.0
+8220,"Colleges, universities, professional schools and junior colleges",64458442.23,174138.0
+5983,"Fuel dealers - fuel oil, wood, coal and liquefied petroleum",63408848.71,424153.0
+5732,Electronics shops,63199765.38,468689.0
+5310,Discount shops,61488028.92,3207149.0
+8021,Dentists and orthodontists,61395664.54,330641.0
+4121,Taxi-cabs and limousines,61377548.28,3251952.0
+5511,"Car and truck dealers (new and used) sales, services, repairs, parts and leasing",61007178.68,147925.0
+5251,Hardware shops,59470648.85,1062738.0
+5542,Automated Fuel Dispensers,53358308.46,1207556.0
+8011,Doctors and physicians - not elsewhere classified,52789699.1,566609.0
+5211,Lumber and building materials outlets,52395446.9,555561.0
+5977,Cosmetic Stores,48902149.21,1023353.0
+5621,Women`s ready-to-wear shops,47914180.35,613567.0
+7997,"Membership clubs (sports, recreation, athletic), country clubs and private golf courses",47356087.66,1145632.0
+CONSVC,Construction Services,46505155.78,92645.0
+5818,Digital Goods - Large Digital Goods Merchant,46387974.43,5746595.0
+8099,Medical services and health practitioners - not elsewhere classified,46165101.3,456748.0
+5655,Sports and riding apparel shops,45954937.89,574416.0
+4899,Cable and other pay television services,45766298.24,1967732.0
+5941,Sporting goods shops,42722682.15,590191.0
+9402,Postal services - government only,39977878.86,660358.0
+7538,Automotive Service Shops (Non-Dealer),39054115.17,162228.0
+4789,Transportation services - not elsewhere classified,36676170.34,2799055.0
+5200,Home supply warehouse outlets,35944352.84,695242.0
+7399,Business services - not elsewhere classified,34975354.39,707117.0
+8299,Schools and educational services - not elsewhere classified,34854456.98,375594.0
+5816,Digital Goods - Games,34247718.05,2523100.0
+5944,"Jewellery, watch, clock and silverware shops",33117991.89,218004.0
+8062,Hospitals,31905701.76,624734.0
+5945,"Hobby, toy and game shops",31315517.41,684160.0
+5931,Used merchandise and second-hand shops,30549364.96,1624585.0
+5815,"Digital Goods Media - Books, Movies, Music",28542286.74,2080061.0
+5995,"Pet shops, pet food and supplies",28414315.87,599170.0
+5719,Miscellaneous home furnishing speciality shops,27319743.33,512980.0
+7523,Parking lots and garages,27045592.58,4154656.0
+5947,"Gift, card, novelty and souvenir shops",26389549.06,1181365.0
+CHRTY,Charity,26329786.94,844086.0
+G350,Hotels (codes between 3501 and 3999),25861407.3,215605.0
+8043,"Opticians, optical goods and eyeglasses",25393763.55,179468.0
+5661,Shoe shops,24850636.78,281334.0
+0742,Veterinary services,24741885.88,251499.0
+7299,Miscellaneous personal services - not elsewhere classified,23852002.66,510708.0
+5422,Freezer and locker meat provisioners,23306223.08,1032584.0
+7298,Health and beauty spas,23157952.64,475827.0
+5451,Dairies,22002268.52,1269577.0
+5533,Automotive Parts and Accessories Stores,21736397.55,231635.0
+8999,Professional services - not elsewhere classified,21692446.72,269293.0
+8398,Charitable and social service organisations,20719660.51,704805.0
+6211,Securities - brokers and dealers,20291109.91,82323.0
+5699,Miscellaneous apparel and accessory shops,19467512.64,348699.0
+5722,Household appliance shops,19225976.0,112551.0
+5921,"Package shops - beer, wine and liquor",19176579.52,690021.0
+4784,Tolls and bridge fees,18864699.5,2667991.0
+5713,Floor covering services,18854921.02,32733.0
+7999,Recreation services - not elsewhere classified,18853567.72,666994.0
+6513,Real Estate Agents and Managers,17993639.06,49218.0
+7991,Tourist attractions and exhibits,17600990.72,341290.0
+5942,Book Stores,17565354.44,878027.0
+5532,Automotive Tire Stores,17021207.47,104667.0
+5993,Cigar shops and stands,16970362.99,550654.0
+5309,Duty-free shops,16932646.76,309078.0
+8931,"Accounting, Auditing, and Bookkeeping Services",16792881.64,43604.0
+8699,Membership organisation - not elsewhere classified,16437238.29,429913.0
+5811,Caterers,16428473.59,2335248.0
+4111,"Local and suburban commuter passenger transportation, including ferries",15562080.77,1519166.0
+1799,Special trade contractors - not elsewhere classified,14923224.22,15292.0
+7832,Motion picture theatres,14726520.87,687363.0
+5611,Men`s and boys` clothing and accessory shops,14393055.78,121078.0
+4112,Passenger railways,13819967.01,683525.0
+7311,Advertising Services,13624968.13,294832.0
+5521,"Car and truck dealers (used only) sales, service, repairs, parts and leasing",13481674.36,16534.0
+7941,"Commercial sports, professional sports clubs, athletic fields and sports promoters",13210976.93,318792.0
+5817,Digital Goods - Applications (Excludes Games),13177128.78,629781.0
+5960,Direct marketing - insurance services,12492777.49,34628.0
+5261,"Lawn and garden supply outlets, including nurseries",12323975.52,205958.0
+7512,Automobile Rental Agency-not elsewhere classified,12255093.47,121975.0
+4812,Telecommunication equipment and telephone sales,11196648.04,218485.0
+OFFEQ,Office Equipment,10991738.92,338886.0
+5462,Bakeries,10809738.54,963372.0
+4816,Computer network/information services,10779959.63,215874.0
+4511,Airlines and Air Carriers (Not Elsewhere Classified),10317141.27,79986.0
+7372,"Computer programming, data processing and integrated systems design services",10298665.81,459660.0
+6051,"Non-financial institutions - foreign currency, money orders (not wire transfer), scrip and travellers` checks",9938987.83,79291.0
+5331,Variety stores,9823080.67,635241.0
+4582,"Airports, Flying Fields, and Airport Terminals",9471024.47,233370.0
+5994,Newsagents and news-stands,9224433.53,731314.0
+5074,Plumbing and heating equipment and supplies,8905420.76,28978.0
+5441,"Candy, nut and confectionery shops",8513582.13,789459.0
+8211,Elementary and secondary schools,8473642.88,185008.0
+5631,Women`s accessory and speciality shops,8396768.86,146036.0
+5065,Electrical parts and equipment,8367316.15,59035.0
+5940,Bicycle Shops - Sales and Service,8211176.54,137670.0
+5072,Hardware equipment and supplies,8168585.27,90049.0
+5714,"Drapery, window covering and upholstery shops",7965425.72,51596.0
+5039,Construction materials - not elsewhere classified,7942503.56,22589.0
+1750,Carpentry contractors,7847994.47,3795.0
+7996,"Amusement Parks, Circuses, Carnivals, and Fortune Tellers",7354352.86,236055.0
+4131,Bus Lines,7202133.11,563300.0
+5968,Direct marketing - continuity/subscription merchants,7149147.75,552058.0
+4411,Steamships and cruise lines,6973486.75,34076.0
+G335,Car rentals (codes between 3351 and 3500),6927985.18,37388.0
+5013,Motor vehicle supplies and new parts,6911588.23,70335.0
+7392,"Management, consulting and public relations services",6848815.53,73559.0
+5964,Direct marketing - catalogue merchants,6667037.53,142508.0
+1711,"Heating, plumbing and air-conditioning contractors",6280663.62,17678.0
+5992,Florists,6092009.51,135323.0
+7531,Automotive Body Repair Shops,6090459.79,36438.0
+5300,Wholesale clubs,6000865.27,63409.0
+1520,General contractors - residential and commercial,5803412.66,28819.0
+5967,Direct marketing - inbound telemarketing merchants,5718304.41,257253.0
+8641,"Civic, social and fraternal associations",5610126.43,139281.0
+5045,"Computers, computer peripheral equipment - not elsewhere classified",5398113.22,114815.0
+7221,Photographic studios,5373761.56,226512.0
+5733,"Music shops - musical instruments, pianos and sheet music",5356602.85,49023.0
+1740,"Masonry, stonework, tile setting, plastering and insulation contractors",5188693.41,12084.0
+5599,"Miscellaneous automotive, aircraft and farm equipment dealers - not elsewhere classified",4851232.14,21817.0
+5641,Children`s and infants` wear shops,4717713.58,53332.0
+8111,Legal services and attorneys,4678746.88,14456.0
+5718,"Fireplaces, fireplace screens and accessories shops",4571663.2,7879.0
+7629,Electrical and small appliance repair shops,4483825.2,25240.0
+7394,"Equipment, tool, furniture and appliance rentals and leasing",4460562.53,69015.0
+6540,Non-Financial Institutions - Stored Value Card Purchase/Load,4302730.71,46595.0
+5231,"Glass, paint and wallpaper shops",4085993.19,44495.0
+8050,Nursing and personal care facilities,4061408.75,19594.0
+7929,"Bands, Orchestras, and Miscellaneous Entertainers (Not Elsewhere Classified)",4050591.12,112811.0
+7349,"Cleaning, maintenance and janitorial services",3871185.05,36586.0
+7994,Video game arcades and establishments,3797070.04,206128.0
+5948,Luggage and leather goods shops,3601765.21,30505.0
+7261,Funeral services and crematoriums,3542367.0,4019.0
+5262,Marketplaces (online Marketplaces),3540942.71,68165.0
+5970,Artist`s Supply and Craft Shops,3484446.93,116364.0
+5552,Electric Vehicle Charging,3418590.15,225838.0
+7992,Public golf courses,3406816.25,90595.0
+5094,"Precious stones and metals, watches and jewellery",3345449.37,21332.0
+5975,"Hearing aids - sales, service and supplies",3264578.04,13179.0
+1731,Electrical contractors,3259354.1,9603.0
+8351,Child care services,3182236.51,49403.0
+8071,Medical and dental laboratories,2939465.3,18166.0
+5946,Camera and photographic supply shops,2865164.83,40295.0
+7296,"Clothing rentals - costumes, uniforms and formal wear",2847801.6,53051.0
+7210,"Laundry, cleaning and garment services",2846351.44,95652.0
+4215,Courier services - air and ground and freight forwarders,2803647.12,65011.0
+8675,Automobile Associations,2754542.58,48354.0
+5047,Dental/laboratory/medical/ophthalmic hospital equipment and supplies,2754256.61,17358.0
+5122,"Drugs, drug proprietors",2728291.37,89095.0
+2741,Miscellaneous publishing and printing services,2690730.98,73368.0
+7622,Electronics repair shops,2681951.22,76043.0
+9311,Tax payments,2667098.45,16747.0
+5943,"Stationery, office and school supply shops",2621374.07,167312.0
+4225,"Public warehousing and storage - farm products, refrigerated goods and household goods",2605647.38,20439.0
+7699,Miscellaneous repair shops and related services,2597959.99,38608.0
+5949,"Sewing, needlework, fabric and piece goods shops",2585590.81,68101.0
+5137,"Men`s, women`s and children`s uniforms and commercial clothing",2470461.35,28818.0
+7032,Sporting and recreational camps,2453574.56,53839.0
+7534,Tyre retreading and repair shops,2450863.67,15134.0
+5085,Industrial supplies - not elsewhere classified,2416822.6,12730.0
+5735,Record shops,2393358.08,69433.0
+5192,"Books, Periodicals and Newspapers",2380797.85,72622.0
+5099,Durable goods - not elsewhere classified,2358929.27,10782.0
+5971,Art Dealers and Galleries,2257885.63,27272.0
+5193,"Florists` supplies, nursery stock and flowers",2103229.69,30780.0
+7033,Trailer parks and camp-sites,2047900.45,15923.0
+1771,Concrete work contractors,2020420.09,3162.0
+7216,Dry cleaners,2017978.18,62960.0
+5697,"Tailors, seamstresses, mending and alterations",1959912.24,36328.0
+5172,Petroleum and petroleum products,1926407.97,20762.0
+4214,"Motor freight carriers and trucking - local and long distance, moving and storage companies and local delivery",1895250.53,13180.0
+5571,Motorcycle shops and dealers,1879599.23,8778.0
+5046,Commercial equipment - not elsewhere classified,1837236.68,13194.0
+8042,Optometrists and ophthalmologists,1817910.5,7818.0
+8049,Podiatrists and chiropodists,1817288.46,22442.0
+8911,"Architectural, Engineering, and Surveying Services",1758166.32,20291.0
+7393,"Detective agencies, protective agencies and security services, including armoured cars and guard dogs",1728118.23,16814.0
+5932,"Antique Shops - Sales, Repairs, and Restoration Services",1679587.7,22336.0
+7998,"Aquariums, Seaquariums, Dolphinariums, and Zoos",1637115.36,32881.0
+5111,"Stationery, office supplies and printing and writing paper",1562207.64,42583.0
+5199,Non-durable goods - not elsewhere classified,1546510.62,27966.0
+7333,"Commercial photography, art and graphics",1457087.57,37638.0
+7911,"Dance halls, studios and schools",1431706.96,23188.0
+7297,Massage parlours,1409993.84,38437.0
+8661,Religious organisations,1409573.19,67370.0
+5969,Direct marketing/direct marketers - not elsewhere classified,1406418.9,21675.0
+8041,Chiropractors,1384428.69,19696.0
+7273,Dating and escort services,1315334.18,45836.0
+7278,Buying and shopping services and clubs,1308772.16,23508.0
+5198,"Paints, varnishes and supplies",1208903.2,14200.0
+7211,Laundry services - family and commercial,1199589.19,157589.0
+7379,Computer maintenance and repair services - not elsewhere classified,1172901.34,23565.0
+7542,Car washes,1143282.32,72352.0
+1761,"Roofing, siding and sheet metal work contractors",1008038.55,1323.0
+7361,Employment agencies and temporary help services,973993.42,7182.0
+7993,Video amusement game supplies,968475.27,21701.0
+0780,Landscaping and horticultural services,954546.8,5356.0
+5965,Direct marketing - combination catalogue and retail merchants,931664.57,15179.0
+4468,"Marinas, marine service and supplies",898417.08,9745.0
+5963,Door-to-door sales,897364.71,3005.0
+7933,Bowling Alleys,884621.19,34888.0
+7277,"Counselling services - debt, marriage and personal",876343.12,9563.0
+8244,Business and secretarial schools,786934.13,4994.0
+7395,Photofinishing laboratories and photo developing,766620.37,48207.0
+8249,Trade and vocational schools,694672.36,4962.0
+5021,Office and commercial furniture,689360.02,5240.0
+7631,"Watch, clock and jewellery repair shops",659677.45,8895.0
+5962,Telemarketing - travel-related arrangement services,614584.8,910.0
+5698,Wig and toupee shops,590229.32,4159.0
+2842,"Speciality cleaning, polishing and sanitation preparations",544674.6,7140.0
+5935,Wrecking and salvage yards,519163.7,3899.0
+7251,"Shoe repair shops, shoe shine parlours and hat cleaning shops",491091.67,23706.0
+7641,"Furniture reupholstery, repair and refinishing",460463.85,2171.0
+5950,Glassware and crystal shops,453107.49,6824.0
+7012,Timeshares,425703.16,2537.0
+7342,Exterminating and disinfecting services,424883.12,1133.0
+5972,Stamp and coin shops,422443.33,2827.0
+4457,Boat Rentals and Leasing,411445.05,5881.0
+5044,"Office, photographic, photocopy and microfilm equipment",397412.3,5411.0
+5998,Tent and awning shops,390269.32,12206.0
+8031,Osteopaths,386426.37,5079.0
+5051,Metal service centres and offices,372973.38,1153.0
+5139,Commercial footwear,362019.52,3412.0
+7549,Towing services,353962.13,1771.0
+5973,Religious goods and shops,353793.45,13194.0
+7217,Carpet and upholstery cleaning,342142.38,900.0
+5976,Orthopaedic goods and prosthetic devices,327340.31,3747.0
+7519,Motor home and recreational vehicle rentals,324523.36,1874.0
+5169,Chemicals and allied products - not elsewhere classified,321069.91,3482.0
+5271,Mobile home dealers,316725.18,1074.0
+5561,"Camper, recreational and utility trailer dealers",316696.23,1163.0
+7841,Video tape rentals,288495.63,22331.0
+5592,Motor home dealers,287171.05,405.0
+5996,"Swimming pools - sales, supplies and services",286275.63,3853.0
+7338,"Quick copy, reproduction and blueprinting services",282558.71,8288.0
+5551,Boat Dealers,254183.26,2254.0
+7375,Information retrieval services,248682.1,8881.0
+7535,Automotive Paint Shops,245814.47,1400.0
+8734,Testing laboratories (non-medical),245488.12,2337.0
+7932,Billiard and Pool Establishments,220834.89,11498.0
+7829,Motion picture and video tape production and distribution,207242.88,16383.0
+8651,Political organisations,190093.52,6190.0
+5131,"Piece goods, notions and other dry goods",186224.1,4124.0
+7692,Welding services,173354.66,889.0
+7276,Tax preparation services,170475.22,469.0
+9405,U.S. Federal Government Agencies or Departments,168606.37,4741.0
+9211,"Court costs, including alimony and child support",147287.14,1226.0
+2791,"Typesetting, platemaking and related services",138851.5,3211.0
+5933,Pawn shops,138273.63,864.0
+7513,Truck and utility trailer rentals,125294.91,847.0
+5997,Electric razor outlets - sales and service,124573.14,2808.0
+9222,Fines,123595.94,767.0
+8241,Correspondence schools,118212.24,1116.0
+9406,Government-Owned Lotteries (Non-U.S. region),114969.26,7062.0
+7623,Air Conditioning and Refrigeration Repair Shops,111235.29,408.0
+4011,Railroads,110797.0,5208.0
+5681,Furriers and fur shops,87608.63,1245.0
+7322,Debt collection agencies,86283.57,656.0
+7339,Stenographic and secretarial support services,57744.6,850.0
+5531,Auto Store,45113.19,783.0
+7321,Consumer credit reporting agencies,24854.7,621.0
+4119,Ambulance Services,21209.9,270.0
+4821,Telegraph services,17445.54,891.0
+5937,Antique Reproductions,16618.29,184.0
+5966,Direct marketing - outbound telemarketing merchants,3687.73,52.0
+5978,"Typewriter outlets - sales, service and rentals",2201.76,43.0
+5598,Snowmobile dealers,1509.89,54.0
+7800,Government-Owned Lotteries (US Region only),812.19,
+0743,Wine producers,0.0,0.0
+5299,Warehouse Club Gas,0.0,0.0
+9751,"UK Supermarkets, Electronic Hot File",0.0,0.0
+7539,Automotive Service Shops (Spain) - Other Merchant Categories,0.0,0.0
+7280,Hospital Patient-Personal Funds Withdrawal,0.0,0.0
+0744,Champagne producers,0.0,0.0
+6399,"Insurance, Not Elsewhere Classified ( no longer valid for first presentment work)",0.0,0.0
+6760,Savings Bonds,0.0,0.0
+7332,Blueprinting and Photocopying Services,0.0,0.0
+1406,H&M Moda (Spain)-Retail Merchants,0.0,0.0
+5974,Rubber Stamp Store,0.0,0.0
+6611,Overpayments,0.0,0.0
+6529,Remote Stored Value Load - Member Financial Institution,0.0,0.0
+6535,Value Purchase-Member Financial Institution,0.0,0.0
+9700,Automated Referral Service,0.0,0.0
+9701,Visa Credential Server,0.0,0.0
+5715,Alcoholic beverage wholesalers,0.0,0.0
+8044,Optical Goods and Eyeglasses,0.0,0.0
+9034,I-Purchasing Pilot,0.0,0.0
+9754,"Gambling-Horse, Dog Racing, State Lottery",0.0,0.0
+1353,Dia (Spain)-Hypermarkets of Food,0.0,0.0
+5961,Mail Order Houses Including Catalog Order Stores,0.0,0.0
+7295,Babysitting Services,0.0,0.0
+5333,Hypermarkets of food,0.0,0.0
+9702,Emergency Services (GCAS) (Visa use only),0.0,0.0
+6050,Quasi Cash-Customer Financial Institution,0.0,0.0
+7833,Express Payment Service - Motion Picture Theater,0.0,0.0
+6539,Funding Transaction (Excluding MoneySend),0.0,0.0
+6533,Payment Transaction-Merchant,0.0,0.0
+6381,Insurance-Premiums,0.0,0.0
+6010,Financial institutions - manual cash disbursements,0.0,0.0
+6530,Remove Stored Value Load - Merchant,0.0,0.0
+7511,Truck Stop,0.0,0.0
+6532,Payment Transaction-Customer Financial Institution,0.0,0.0
+7524,Express Payment Service Merchants-Parking Lots and Garages,0.0,0.0
+9752,"UK Petrol Stations, Electronic Hot File",0.0,0.0
+4815,Monthly summary telephone charges,0.0,0.0
+4813,Key-entry Telecom Merchant providing single local and long-distance phone calls using a central access number in a non-face-to-face environment using key entry,0.0,0.0
+4723,Package Tour Operators - Germany Only,,4.0
+9223,Bail and Bond Payments,,15.0

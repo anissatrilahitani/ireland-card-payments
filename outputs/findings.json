@@ -1,0 +1,680 @@
+{
+  "latest_month": "2026-10",
+  "card_spend_eur": 9541025532.48,
+  "card_spend_volume": 260796932.0,
+  "card_spend_yoy_pct": -0.03187934770131051,
+  "domestic_spend_eur": 7764335039.46,
+  "domestic_online_eur": 3398543321.49,
+  "domestic_pos_eur": 4365791717.97,
+  "overseas_spend_eur": 1776690493.02,
+  "cash_withdrawal_eur": 1057877040.12,
+  "top_merchants": [
+    {
+      "merchant_code": "RETAIL",
+      "merchant_name": "Retail",
+      "spend_eur": 4424731517.21,
+      "spend_volume": 146421402.0
+    },
+    {
+      "merchant_code": "SERVICES",
+      "merchant_name": "Services",
+      "spend_eur": 3479017218.74,
+      "spend_volume": 46727740.0
+    },
+    {
+      "merchant_code": "GRCRS",
+      "merchant_name": "Groceries/Perishables",
+      "spend_eur": 1876118481.77,
+      "spend_volume": 80115753.0
+    },
+    {
+      "merchant_code": "FINSVC",
+      "merchant_name": "Financial Services",
+      "spend_eur": 1512119082.67,
+      "spend_volume": 9364692.0
+    },
+    {
+      "merchant_code": "SOCIAL",
+      "merchant_name": "Social",
+      "spend_eur": 1371085081.85,
+      "spend_volume": 64895394.0
+    },
+    {
+      "merchant_code": "5411",
+      "merchant_name": "Groceries and supermarkets",
+      "spend_eur": 1295757762.01,
+      "spend_volume": 50613332.0
+    },
+    {
+      "merchant_code": "RSTRNT",
+      "merchant_name": "Restaurants/Dining",
+      "spend_eur": 900490740.06,
+      "spend_volume": 51204959.0
+    },
+    {
+      "merchant_code": "CNSDUR",
+      "merchant_name": "Consumer Durables",
+      "spend_eur": 693553148.52,
+      "spend_volume": 18359313.0
+    }
+  ],
+  "top_counties": [
+    {
+      "county_name": "Dublin",
+      "spend_eur": 4104263565.34,
+      "contactless_eur": 1118286046.38
+    },
+    {
+      "county_name": "Cork",
+      "spend_eur": 716280093.69,
+      "contactless_eur": 349604683.65
+    },
+    {
+      "county_name": "Galway",
+      "spend_eur": 308692106.02,
+      "contactless_eur": 151122105.53
+    },
+    {
+      "county_name": "Limerick",
+      "spend_eur": 250842317.38,
+      "contactless_eur": 125956669.64
+    },
+    {
+      "county_name": "Kildare",
+      "spend_eur": 246467023.52,
+      "contactless_eur": 140327020.51
+    },
+    {
+      "county_name": "Meath",
+      "spend_eur": 185522650.71,
+      "contactless_eur": 109322844.0
+    },
+    {
+      "county_name": "Clare",
+      "spend_eur": 182641420.47,
+      "contactless_eur": 70271636.31
+    },
+    {
+      "county_name": "Louth",
+      "spend_eur": 166231227.37,
+      "contactless_eur": 74719481.44
+    }
+  ],
+  "grocery_like_merchants": [
+    {
+      "merchant_code": "GRCRS",
+      "merchant_name": "Groceries/Perishables",
+      "spend_eur": 1876118481.77,
+      "spend_volume": 80115753.0
+    },
+    {
+      "merchant_code": "5411",
+      "merchant_name": "Groceries and supermarkets",
+      "spend_eur": 1295757762.01,
+      "spend_volume": 50613332.0
+    },
+    {
+      "merchant_code": "9751",
+      "merchant_name": "UK Supermarkets, Electronic Hot File",
+      "spend_eur": 0.0,
+      "spend_volume": 0.0
+    }
+  ],
+  "card_fraud_2025_eur": 51010183.67,
+  "card_total_2025_eur": 186847787685.31,
+  "credit_transfer_fraud_2025_eur": 83343101.03,
+  "fraud_2025": [
+    {
+      "report_year": 2025,
+      "transaction_type": "Card payments",
+      "fraud_flag": "Fraud",
+      "unit_measure": "EUR",
+      "observation": 51010183.67,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Card payments",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 186847787685.31,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Cash withdrawals using cards",
+      "fraud_flag": "Fraud",
+      "unit_measure": "EUR",
+      "observation": 853008.38,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Cash withdrawals using cards",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 15405820970.400002,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Cheques",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 26142885613.91,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Credit transfers",
+      "fraud_flag": "Fraud",
+      "unit_measure": "EUR",
+      "observation": 83343101.03,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Credit transfers",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 11753063226454.18,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Direct debits",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 183048994333.48,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "E-money payments",
+      "fraud_flag": "Fraud",
+      "unit_measure": "EUR",
+      "observation": null,
+      "half_year_rows": 2,
+      "published_rows": 0
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "E-money payments",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 82194103432.7,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Money remittances",
+      "fraud_flag": "Fraud",
+      "unit_measure": "EUR",
+      "observation": null,
+      "half_year_rows": 2,
+      "published_rows": 0
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Money remittances",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 26915380581.64,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Other payment services",
+      "fraud_flag": "Fraud",
+      "unit_measure": "EUR",
+      "observation": 0.0,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Other payment services",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 6497791224.110001,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Total payment transactions",
+      "fraud_flag": "Fraud",
+      "unit_measure": "EUR",
+      "observation": null,
+      "half_year_rows": 2,
+      "published_rows": 0
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Total payment transactions",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 12370576768597.898,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Total payment transactions, excluding cash withdrawals",
+      "fraud_flag": "Fraud",
+      "unit_measure": "EUR",
+      "observation": 112474299.05000001,
+      "half_year_rows": 2,
+      "published_rows": 2
+    },
+    {
+      "report_year": 2025,
+      "transaction_type": "Total payment transactions, excluding cash withdrawals",
+      "fraud_flag": "Total",
+      "unit_measure": "EUR",
+      "observation": 8155719627772.449,
+      "half_year_rows": 2,
+      "published_rows": 2
+    }
+  ],
+  "fraud_channel_latest": [
+    {
+      "report_year": 2025,
+      "remote_channel": "Online",
+      "fraud_type": "Fraud",
+      "unit_measure": "EUR",
+      "observation": 10270626.54
+    },
+    {
+      "report_year": 2025,
+      "remote_channel": "Online",
+      "fraud_type": "Fraud",
+      "unit_measure": "PN",
+      "observation": 115418.0
+    },
+    {
+      "report_year": 2025,
+      "remote_channel": "Online",
+      "fraud_type": "Total",
+      "unit_measure": "PN",
+      "observation": 582854106.0
+    },
+    {
+      "report_year": 2025,
+      "remote_channel": "Online",
+      "fraud_type": "Total",
+      "unit_measure": "EUR",
+      "observation": 45701900039.25
+    },
+    {
+      "report_year": 2025,
+      "remote_channel": "POS",
+      "fraud_type": "Fraud",
+      "unit_measure": "EUR",
+      "observation": 2460803.2300000004
+    },
+    {
+      "report_year": 2025,
+      "remote_channel": "POS",
+      "fraud_type": "Fraud",
+      "unit_measure": "PN",
+      "observation": 28744.0
+    },
+    {
+      "report_year": 2025,
+      "remote_channel": "POS",
+      "fraud_type": "Total",
+      "unit_measure": "EUR",
+      "observation": 55765144670.05
+    },
+    {
+      "report_year": 2025,
+      "remote_channel": "POS",
+      "fraud_type": "Total",
+      "unit_measure": "PN",
+      "observation": 1962181689.0
+    }
+  ],
+  "fraud_sca_latest": [
+    {
+      "sca_status": "SCA",
+      "unit_measure": "EUR",
+      "observation": 7687222.0
+    },
+    {
+      "sca_status": "Non-SCA",
+      "unit_measure": "EUR",
+      "observation": 5044207.77
+    },
+    {
+      "sca_status": "Non-SCA",
+      "unit_measure": "PN",
+      "observation": 112017.0
+    },
+    {
+      "sca_status": "SCA",
+      "unit_measure": "PN",
+      "observation": 22138.0
+    }
+  ],
+  "merchant_sectors_latest": [
+    {
+      "merchant_name": "Retail",
+      "spend_eur": 4424731517.21,
+      "spend_volume": 146421402.0
+    },
+    {
+      "merchant_name": "Services",
+      "spend_eur": 3479017218.74,
+      "spend_volume": 46727740.0
+    },
+    {
+      "merchant_name": "Social",
+      "spend_eur": 1371085081.85,
+      "spend_volume": 64895394.0
+    },
+    {
+      "merchant_name": "Misc",
+      "spend_eur": 266154380.4,
+      "spend_volume": 2751008.0
+    }
+  ],
+  "merchant_subsectors_latest": [
+    {
+      "merchant_code": "GRCRS",
+      "merchant_name": "Groceries/Perishables",
+      "spend_eur": 1876118481.77,
+      "spend_volume": 80115753.0
+    },
+    {
+      "merchant_code": "FINSVC",
+      "merchant_name": "Financial Services",
+      "spend_eur": 1512119082.67,
+      "spend_volume": 9364692.0
+    },
+    {
+      "merchant_code": "RSTRNT",
+      "merchant_name": "Restaurants/Dining",
+      "spend_eur": 900490740.06,
+      "spend_volume": 51204959.0
+    },
+    {
+      "merchant_code": "CNSDUR",
+      "merchant_name": "Consumer Durables",
+      "spend_eur": 693553148.52,
+      "spend_volume": 18359313.0
+    },
+    {
+      "merchant_code": "TRANS",
+      "merchant_name": "Transport",
+      "spend_eur": 651889702.42,
+      "spend_volume": 18083070.0
+    },
+    {
+      "merchant_code": "AUTO",
+      "merchant_name": "Automotive",
+      "spend_eur": 605667544.57,
+      "spend_volume": 20247444.0
+    },
+    {
+      "merchant_code": "CLTHG",
+      "merchant_name": "Clothing",
+      "spend_eur": 437832120.26,
+      "spend_volume": 7022247.0
+    },
+    {
+      "merchant_code": "ENTRT",
+      "merchant_name": "Entertainment",
+      "spend_eur": 395297658.8,
+      "spend_volume": 11440918.0
+    },
+    {
+      "merchant_code": "HRDWR",
+      "merchant_name": "Hardware",
+      "spend_eur": 373730838.32,
+      "spend_volume": 3969547.0
+    },
+    {
+      "merchant_code": "ACCMD",
+      "merchant_name": "Accommodation",
+      "spend_eur": 312247544.86,
+      "spend_volume": 3714033.0
+    }
+  ],
+  "county_contactless_latest": [
+    {
+      "county_name": "Dublin",
+      "spend_eur": 4104263565.34,
+      "contactless_eur": 1118286046.38,
+      "contactless_share": 0.272469354995568
+    },
+    {
+      "county_name": "Cork",
+      "spend_eur": 716280093.69,
+      "contactless_eur": 349604683.65,
+      "contactless_share": 0.48808376322308616
+    },
+    {
+      "county_name": "Galway",
+      "spend_eur": 308692106.02,
+      "contactless_eur": 151122105.53,
+      "contactless_share": 0.4895561064985863
+    },
+    {
+      "county_name": "Limerick",
+      "spend_eur": 250842317.38,
+      "contactless_eur": 125956669.64,
+      "contactless_share": 0.5021348509118928
+    },
+    {
+      "county_name": "Kildare",
+      "spend_eur": 246467023.52,
+      "contactless_eur": 140327020.51,
+      "contactless_share": 0.5693541411985806
+    },
+    {
+      "county_name": "Meath",
+      "spend_eur": 185522650.71,
+      "contactless_eur": 109322844.0,
+      "contactless_share": 0.5892695235951979
+    },
+    {
+      "county_name": "Clare",
+      "spend_eur": 182641420.47,
+      "contactless_eur": 70271636.31,
+      "contactless_share": 0.3847519151415194
+    },
+    {
+      "county_name": "Louth",
+      "spend_eur": 166231227.37,
+      "contactless_eur": 74719481.44,
+      "contactless_share": 0.44949124555092307
+    },
+    {
+      "county_name": "Wexford",
+      "spend_eur": 148164178.16,
+      "contactless_eur": 80060448.63,
+      "contactless_share": 0.540349561035894
+    },
+    {
+      "county_name": "Kerry",
+      "spend_eur": 144541433.51,
+      "contactless_eur": 75199985.95,
+      "contactless_share": 0.5202659481358841
+    }
+  ],
+  "domestic_financial_services_eur": 1329228516.03,
+  "domestic_financial_services_yoy_pct": -0.3734219860575021,
+  "domestic_financial_services_yoy_eur": -792180927.73,
+  "card_fraud_rate_annual": [
+    {
+      "report_year": 2022,
+      "fraud_eur": 33797029.44,
+      "total_eur": 108563433009.0,
+      "fraud_rate": 0.0003113113550600246
+    },
+    {
+      "report_year": 2023,
+      "fraud_eur": 43439835.980000004,
+      "total_eur": 126621266275.63,
+      "fraud_rate": 0.0003430690377510511
+    },
+    {
+      "report_year": 2024,
+      "fraud_eur": 43013608.82000001,
+      "total_eur": 154344360835.37,
+      "fraud_rate": 0.000278685975873651
+    },
+    {
+      "report_year": 2025,
+      "fraud_eur": 51010183.67,
+      "total_eur": 186847787685.31,
+      "fraud_rate": 0.00027300394776903444
+    }
+  ],
+  "payment_fraud_published_latest": [
+    {
+      "transaction_type": "Credit transfers",
+      "fraud_eur": 83343101.03
+    },
+    {
+      "transaction_type": "Card payments",
+      "fraud_eur": 51010183.67
+    },
+    {
+      "transaction_type": "Cash withdrawals using cards",
+      "fraud_eur": 853008.38
+    }
+  ],
+  "card_fraud_function_latest": [
+    {
+      "remote_channel": "Online",
+      "card_function": "Credit card",
+      "unit_measure": "EUR",
+      "observation": 1596313.09
+    },
+    {
+      "remote_channel": "Online",
+      "card_function": "Credit card",
+      "unit_measure": "PN",
+      "observation": 16142.0
+    },
+    {
+      "remote_channel": "Online",
+      "card_function": "Debit card",
+      "unit_measure": "EUR",
+      "observation": 8512437.49
+    },
+    {
+      "remote_channel": "Online",
+      "card_function": "Debit card",
+      "unit_measure": "PN",
+      "observation": 96949.0
+    },
+    {
+      "remote_channel": "POS",
+      "card_function": "Credit card",
+      "unit_measure": "EUR",
+      "observation": 340480.89
+    },
+    {
+      "remote_channel": "POS",
+      "card_function": "Credit card",
+      "unit_measure": "PN",
+      "observation": 3217.0
+    },
+    {
+      "remote_channel": "POS",
+      "card_function": "Debit card",
+      "unit_measure": "EUR",
+      "observation": 2086485.56
+    },
+    {
+      "remote_channel": "POS",
+      "card_function": "Debit card",
+      "unit_measure": "PN",
+      "observation": 25175.0
+    }
+  ],
+  "card_fraud_sca_channel_latest": [
+    {
+      "remote_channel": "Online",
+      "sca_status": "Non-SCA",
+      "unit_measure": "EUR",
+      "observation": 4724071.380000001
+    },
+    {
+      "remote_channel": "Online",
+      "sca_status": "Non-SCA",
+      "unit_measure": "PN",
+      "observation": 97174.0
+    },
+    {
+      "remote_channel": "Online",
+      "sca_status": "SCA",
+      "unit_measure": "EUR",
+      "observation": 5546555.16
+    },
+    {
+      "remote_channel": "Online",
+      "sca_status": "SCA",
+      "unit_measure": "PN",
+      "observation": 18244.0
+    },
+    {
+      "remote_channel": "POS",
+      "sca_status": "Non-SCA",
+      "unit_measure": "EUR",
+      "observation": 320136.39
+    },
+    {
+      "remote_channel": "POS",
+      "sca_status": "Non-SCA",
+      "unit_measure": "PN",
+      "observation": 14843.0
+    },
+    {
+      "remote_channel": "POS",
+      "sca_status": "SCA",
+      "unit_measure": "EUR",
+      "observation": 2140666.84
+    },
+    {
+      "remote_channel": "POS",
+      "sca_status": "SCA",
+      "unit_measure": "PN",
+      "observation": 3894.0
+    }
+  ],
+  "cards_latest": [
+    {
+      "reporting_period": "2026-10-31 00:00:00",
+      "month_label": "2026-10",
+      "card_function": "Credit card",
+      "cards_issued": 1634420
+    },
+    {
+      "reporting_period": "2026-10-31 00:00:00",
+      "month_label": "2026-10",
+      "card_function": "Debit card",
+      "cards_issued": 8683414
+    }
+  ],
+  "validation": {
+    "cbi_october_card_spend_eur": 9540000000,
+    "card_spend_matches_headline": true,
+    "cbi_2025_card_fraud_eur": 51010000,
+    "card_fraud_matches_headline": true,
+    "domestic_financial_services_matches_headline": true
+  }
+}

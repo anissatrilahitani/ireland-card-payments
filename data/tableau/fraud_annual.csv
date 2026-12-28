@@ -1,0 +1,145 @@
+report_year,transaction_type,fraud_flag,unit_measure,observation,half_year_rows,published_rows
+2022,Card payments,Fraud,EUR,33797029.44,2,2
+2022,Card payments,Fraud,PN,320905.0,2,2
+2022,Card payments,Total,EUR,108563433009.0,2,2
+2022,Card payments,Total,PN,2191912351.0,2,2
+2022,Cash withdrawals using cards,Fraud,EUR,,2,0
+2022,Cash withdrawals using cards,Fraud,PN,,2,0
+2022,Cash withdrawals using cards,Total,EUR,14115461694.77,2,2
+2022,Cash withdrawals using cards,Total,PN,97546379.0,2,2
+2022,Cheques,Total,EUR,41124470647.2,2,2
+2022,Cheques,Total,PN,9522069.0,2,2
+2022,Credit transfers,Fraud,EUR,60557905.96,2,2
+2022,Credit transfers,Fraud,PN,,2,0
+2022,Credit transfers,Total,EUR,9993967113484.2,2,2
+2022,Credit transfers,Total,PN,696802721.0,2,2
+2022,Direct debits,Total,EUR,159043423413.31,2,2
+2022,Direct debits,Total,PN,143499699.0,2,2
+2022,E-money payments,Fraud,EUR,,2,0
+2022,E-money payments,Fraud,PN,,2,0
+2022,E-money payments,Total,EUR,,2,0
+2022,E-money payments,Total,PN,393399887.0,2,2
+2022,Money remittances,Fraud,EUR,,2,0
+2022,Money remittances,Fraud,PN,,2,0
+2022,Money remittances,Total,EUR,16070168293.68,2,2
+2022,Money remittances,Total,PN,,2,0
+2022,Other payment services,Fraud,EUR,0.0,2,2
+2022,Other payment services,Fraud,PN,0.0,2,2
+2022,Other payment services,Total,EUR,5865924517.43,2,2
+2022,Other payment services,Total,PN,4290496.0,2,2
+2022,Total payment transactions,Fraud,EUR,,2,0
+2022,Total payment transactions,Fraud,PN,,2,0
+2022,Total payment transactions,Total,EUR,10439065311056.05,2,2
+2022,Total payment transactions,Total,PN,3668486777.0,2,2
+2022,"Total payment transactions, excluding cash withdrawals",Fraud,EUR,63660200.36,2,2
+2022,"Total payment transactions, excluding cash withdrawals",Fraud,PN,209794.0,2,2
+2022,"Total payment transactions, excluding cash withdrawals",Total,EUR,6521934506079.78,2,2
+2022,"Total payment transactions, excluding cash withdrawals",Total,PN,3139037052.0,2,2
+2023,Card payments,Fraud,EUR,43439835.980000004,2,2
+2023,Card payments,Fraud,PN,391005.0,2,2
+2023,Card payments,Total,EUR,126621266275.63,2,2
+2023,Card payments,Total,PN,2613338295.0,2,2
+2023,Cash withdrawals using cards,Fraud,EUR,,2,0
+2023,Cash withdrawals using cards,Fraud,PN,,2,0
+2023,Cash withdrawals using cards,Total,EUR,15010092261.23,2,2
+2023,Cash withdrawals using cards,Total,PN,100500403.0,2,2
+2023,Cheques,Total,EUR,30660357735.989998,2,2
+2023,Cheques,Total,PN,8718574.0,2,2
+2023,Credit transfers,Fraud,EUR,70613788.44,2,2
+2023,Credit transfers,Fraud,PN,27142.0,2,2
+2023,Credit transfers,Total,EUR,10170196850484.129,2,2
+2023,Credit transfers,Total,PN,934043874.0,2,2
+2023,Direct debits,Total,EUR,167387545793.34,2,2
+2023,Direct debits,Total,PN,147978116.0,2,2
+2023,E-money payments,Fraud,EUR,3361551.48,2,2
+2023,E-money payments,Fraud,PN,,2,0
+2023,E-money payments,Total,EUR,28702915559.35,2,1
+2023,E-money payments,Total,PN,387667693.0,2,2
+2023,Money remittances,Fraud,EUR,,2,0
+2023,Money remittances,Fraud,PN,,2,0
+2023,Money remittances,Total,EUR,18775302792.36,2,2
+2023,Money remittances,Total,PN,30838769.0,2,1
+2023,Other payment services,Fraud,EUR,0.0,2,2
+2023,Other payment services,Fraud,PN,0.0,2,2
+2023,Other payment services,Total,EUR,6220497957.030001,2,2
+2023,Other payment services,Total,PN,4337578.0,2,2
+2023,Total payment transactions,Fraud,EUR,,2,0
+2023,Total payment transactions,Fraud,PN,,2,0
+2023,Total payment transactions,Total,EUR,10653210103184.41,2,2
+2023,Total payment transactions,Total,PN,4364123469.0,2,2
+2023,"Total payment transactions, excluding cash withdrawals",Fraud,EUR,79648371.62,2,2
+2023,"Total payment transactions, excluding cash withdrawals",Fraud,PN,291679.0,2,2
+2023,"Total payment transactions, excluding cash withdrawals",Total,EUR,6803045160615.58,2,2
+2023,"Total payment transactions, excluding cash withdrawals",Total,PN,3761123324.0,2,2
+2024,Card payments,Fraud,EUR,43013608.82000001,2,2
+2024,Card payments,Fraud,PN,417230.0,2,2
+2024,Card payments,Total,EUR,154344360835.37,2,2
+2024,Card payments,Total,PN,3005282713.0,2,2
+2024,Cash withdrawals using cards,Fraud,EUR,,2,0
+2024,Cash withdrawals using cards,Fraud,PN,1577.0,2,1
+2024,Cash withdrawals using cards,Total,EUR,15572669845.15,2,2
+2024,Cash withdrawals using cards,Total,PN,101403854.0,2,2
+2024,Cheques,Total,EUR,28827557115.6,2,2
+2024,Cheques,Total,PN,7760706.0,2,2
+2024,Credit transfers,Fraud,EUR,67605679.28,2,2
+2024,Credit transfers,Fraud,PN,30223.0,2,2
+2024,Credit transfers,Total,EUR,11448874116217.41,2,2
+2024,Credit transfers,Total,PN,1124106594.0,2,2
+2024,Direct debits,Total,EUR,182237792988.13,2,2
+2024,Direct debits,Total,PN,158263302.0,2,2
+2024,E-money payments,Fraud,EUR,,2,0
+2024,E-money payments,Fraud,PN,37058.0,2,2
+2024,E-money payments,Total,EUR,87444763589.45999,2,2
+2024,E-money payments,Total,PN,414788292.0,2,2
+2024,Money remittances,Fraud,EUR,,2,0
+2024,Money remittances,Fraud,PN,,2,0
+2024,Money remittances,Total,EUR,23032216145.9,2,2
+2024,Money remittances,Total,PN,72675731.0,2,2
+2024,Other payment services,Fraud,EUR,0.0,2,2
+2024,Other payment services,Fraud,PN,0.0,2,2
+2024,Other payment services,Total,EUR,5948394889.04,2,2
+2024,Other payment services,Total,PN,4107488.0,2,2
+2024,Total payment transactions,Fraud,EUR,,2,0
+2024,Total payment transactions,Fraud,PN,,2,0
+2024,Total payment transactions,Total,EUR,12013086811555.371,2,2
+2024,Total payment transactions,Total,PN,5037270153.0,2,2
+2024,"Total payment transactions, excluding cash withdrawals",Fraud,EUR,97572786.03,2,2
+2024,"Total payment transactions, excluding cash withdrawals",Fraud,PN,247780.0,2,2
+2024,"Total payment transactions, excluding cash withdrawals",Total,EUR,7839784423980.52,2,2
+2024,"Total payment transactions, excluding cash withdrawals",Total,PN,4311437589.0,2,2
+2025,Card payments,Fraud,EUR,51010183.67,2,2
+2025,Card payments,Fraud,PN,428997.0,2,2
+2025,Card payments,Total,EUR,186847787685.31,2,2
+2025,Card payments,Total,PN,3301791662.0,2,2
+2025,Cash withdrawals using cards,Fraud,EUR,853008.38,2,2
+2025,Cash withdrawals using cards,Fraud,PN,3273.0,2,2
+2025,Cash withdrawals using cards,Total,EUR,15405820970.400002,2,2
+2025,Cash withdrawals using cards,Total,PN,95550826.0,2,2
+2025,Cheques,Total,EUR,26142885613.91,2,2
+2025,Cheques,Total,PN,6493092.0,2,2
+2025,Credit transfers,Fraud,EUR,83343101.03,2,2
+2025,Credit transfers,Fraud,PN,34557.0,2,2
+2025,Credit transfers,Total,EUR,11753063226454.18,2,2
+2025,Credit transfers,Total,PN,1300008885.0,2,2
+2025,Direct debits,Total,EUR,183048994333.48,2,2
+2025,Direct debits,Total,PN,155210073.0,2,2
+2025,E-money payments,Fraud,EUR,,2,0
+2025,E-money payments,Fraud,PN,11559.0,2,1
+2025,E-money payments,Total,EUR,82194103432.7,2,2
+2025,E-money payments,Total,PN,399826320.0,2,2
+2025,Money remittances,Fraud,EUR,,2,0
+2025,Money remittances,Fraud,PN,,2,0
+2025,Money remittances,Total,EUR,26915380581.64,2,2
+2025,Money remittances,Total,PN,88053925.0,2,2
+2025,Other payment services,Fraud,EUR,0.0,2,2
+2025,Other payment services,Fraud,PN,0.0,2,2
+2025,Other payment services,Total,EUR,6497791224.110001,2,2
+2025,Other payment services,Total,PN,4587363.0,2,2
+2025,Total payment transactions,Fraud,EUR,,2,0
+2025,Total payment transactions,Fraud,PN,,2,0
+2025,Total payment transactions,Total,EUR,12370576768597.898,2,2
+2025,Total payment transactions,Total,PN,5600608987.0,2,2
+2025,"Total payment transactions, excluding cash withdrawals",Fraud,EUR,112474299.05000001,2,2
+2025,"Total payment transactions, excluding cash withdrawals",Fraud,PN,306121.0,2,2
+2025,"Total payment transactions, excluding cash withdrawals",Total,EUR,8155719627772.449,2,2
+2025,"Total payment transactions, excluding cash withdrawals",Total,PN,4803946034.0,2,2
